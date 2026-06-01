@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salik73.github.io/sitemap.xml
